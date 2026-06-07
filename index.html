@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NibblyTails · Kwispelen begint van binnen</title>
+  <meta name="description" content="NibblyTails maakt premium dagelijkse supplementen voor honden. Anti-Jeuk ondersteunt een gezonde huid & vacht van binnenuit. Ontwikkeld met een dierenarts, 60 dagen niet-goed-geld-terug." />
+
+  <!-- Fonts: Fredoka (wordmark) · Fraunces (warme serif koppen) · Nunito Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== ANNOUNCEMENT (rust, geen urgency) ===================== -->
+  <div class="announce">
+    <div class="container announce-inner">
+      <span>Gratis verzending vanaf €40</span>
+      <span class="dot">·</span>
+      <span>60 dagen niet-goed-geld-terug</span>
+      <span class="dot">·</span>
+      <span>Ontwikkeld met een dierenarts</span>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="NibblyTails">
+        <span class="wordmark">Nibbly<span class="wm-tails">Ta<span class="wm-i">i<span class="wm-paw" aria-hidden="true"></span></span>ls</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#checker">Doe de check</a>
+        <a href="#anti-jeuk">Anti-Jeuk</a>
+        <a href="#dierenarts">Onze dierenarts</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#prijzen" class="btn btn--primary">Bekijk Anti-Jeuk</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO =====================
+       Principe 1 + 8: één heldere hero, premium-warm (Finn), gekoppeld aan proof. -->
+  <main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Kwispelen begint van binnen.</p>
+        <h1>Minder krabben.<br /><span class="accent">Meer kwispelen.</span></h1>
+        <p class="hero-sub">Dagelijkse soft chews die een gezonde huid &amp; vacht van binnenuit ondersteunen — voor de hond die krabt, likt en maar niet tot rust komt.</p>
+
+        <div class="hero-proof">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>4,8</strong> · <span class="ph">[aantal] reviews</span></span>
+          <!-- PLACEHOLDER review-aantal — vervang door écht geverifieerd getal. Nooit opblazen. -->
+        </div>
+
+        <div class="hero-actions">
+          <a href="#prijzen" class="btn btn--primary btn--lg">Bekijk Anti-Jeuk →</a>
+          <a href="#checker" class="btn btn--ghost btn--lg">Doe de 30-sec check</a>
+        </div>
+
+        <ul class="hero-reassure">
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Ontwikkeld met een dierenarts</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> 60 dagen niet-goed-geld-terug</li>
+          <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Geen vulstoffen, gemaakt in de EU</li>
+        </ul>
+      </div>
+
+      <!-- Nagemaakte donkergroene stazak (BRAND packaging). Placeholder t.b.v. echte productfoto. -->
+      <div class="hero-visual">
+        <span class="hero-blob" aria-hidden="true"></span>
+        <svg class="pouch" viewBox="0 0 300 380" role="img" aria-label="NibblyTails Anti-Jeuk verpakking">
+          <defs>
+            <linearGradient id="pouchBody" x1="0" y1="0" x2="0.4" y2="1">
+              <stop offset="0" stop-color="#34602F"/>
+              <stop offset="1" stop-color="#234021"/>
+            </linearGradient>
+          </defs>
+          <!-- schaduw -->
+          <ellipse cx="150" cy="366" rx="98" ry="12" fill="rgba(31,42,35,.18)"/>
+          <!-- gekrompen bovenrand -->
+          <rect x="58" y="26" width="184" height="20" rx="6" fill="#1F2A23"/>
+          <path d="M58 36 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0 q8 -8 16 0" fill="none" stroke="#1F2A23" stroke-width="3"/>
+          <!-- body -->
+          <rect x="46" y="42" width="208" height="316" rx="22" fill="url(#pouchBody)"/>
+          <!-- zachte glans links -->
+          <rect x="46" y="42" width="26" height="316" rx="22" fill="#FBF7EE" opacity=".06"/>
+          <!-- wordmark in cream -->
+          <text x="150" y="92" text-anchor="middle" class="pouch-wm">NibblyTails</text>
+          <!-- mini-labels rij -->
+          <text x="150" y="116" text-anchor="middle" class="pouch-mini">PREMIUM · ADULT · SKIN · COAT</text>
+          <!-- sage line-art hond (zittend, merk-motief) -->
+          <g class="pouch-dog" transform="translate(150 196)" stroke="#889A7C" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M-22 34 C-30 14 -28 -2 -18 -10 C-22 -22 -16 -30 -10 -28 C-6 -34 4 -34 8 -28 C16 -30 22 -20 18 -10 C28 -2 30 16 22 34 Z"/>
+            <circle cx="-9" cy="-12" r="2.2" fill="#889A7C" stroke="none"/>
+            <circle cx="9" cy="-12" r="2.2" fill="#889A7C" stroke="none"/>
+            <path d="M-3 -4 q3 3 6 0"/>
+            <path d="M-18 -10 q-8 -10 -2 -18"/>
+            <path d="M18 -10 q8 -10 2 -18"/>
+          </g>
+          <!-- ANTI-JEUK lozenge -->
+          <rect x="92" y="244" width="116" height="34" rx="17" fill="#FBF7EE"/>
+          <text x="150" y="266" text-anchor="middle" class="pouch-sku">ANTI-JEUK</text>
+          <!-- body-claim -->
+          <text x="150" y="300" text-anchor="middle" class="pouch-claim">Ondersteunt een gezonde huid &amp; vacht</text>
+          <!-- onderbalk -->
+          <text x="150" y="334" text-anchor="middle" class="pouch-chews">60 SOFT CHEWS</text>
+          <g fill="#C9A05A" opacity=".9">
+            <circle cx="120" cy="344" r="2.4"/><circle cx="128" cy="344" r="2.4"/><circle cx="124" cy="349" r="2.4"/>
+            <circle cx="172" cy="344" r="2.4"/><circle cx="180" cy="344" r="2.4"/><circle cx="176" cy="349" r="2.4"/>
+          </g>
+        </svg>
+
+        <div class="hero-card">
+          <span class="hero-card-star" aria-hidden="true">★★★★★</span>
+          <strong>"Het nachtelijke gekrab is voorbij."</strong>
+          <span>— rustigere huid in 4–8 weken, of je geld terug</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST STRIP =====================
+       Principe 3 + 5: verifieerbare proof + risk-reversal, prominent maar rustig. -->
+  <section class="trust">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z"/></svg>
+        <div><strong>Ontwikkeld met een dierenarts</strong><small>Bij naam — geen anonieme "experts"</small></div>
+      </div>
+      <div class="trust-item">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+        <div><strong>Schone formule</strong><small>Geen onnodige vulstoffen, gemaakt in de EU</small></div>
+      </div>
+      <div class="trust-item">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0Z"/><path d="m8 12 3 3 5-6"/></svg>
+        <div><strong>60 dagen garantie</strong><small>Werkt het niet, dan betaal je niet</small></div>
+      </div>
+      <div class="trust-item">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z"/></svg>
+        <div><strong>Honden komen er vrijwillig voor</strong><small>Smaak waar ze graag op kauwen</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SYMPTOOM-CHECKER =====================
+       Principe 7: korte symptoom-routing (3 vragen), Finn-quiz analoog. -->
+  <section class="section checker" id="checker">
+    <div class="container">
+      <div class="center sec-head">
+        <p class="eyebrow">In 30 seconden</p>
+        <h2>Waar heeft jouw hond last van?</h2>
+        <p class="lead">Drie korte vragen. Wij wijzen je naar het supplement dat past — geen account, geen lang voedingstraject.</p>
+      </div>
+
+      <div class="checker-card">
+        <div class="checker-progress"><i id="checkerBar"></i></div>
+
+        <div class="checker-step is-active" data-step="1">
+          <p class="checker-q">Vraag 1 van 3</p>
+          <h3>Wat valt je het meeste op?</h3>
+          <div class="checker-options">
+            <button class="opt" data-next="2" data-tag="jeuk"><span class="opt-emoji">🐾</span> Krabben, bijten of likken</button>
+            <button class="opt" data-next="2" data-tag="huid"><span class="opt-emoji">✨</span> Droge huid of doffe vacht</button>
+            <button class="opt" data-next="2" data-tag="darm"><span class="opt-emoji">🌿</span> Onrustige darm of zachte ontlasting</button>
+            <button class="opt" data-next="2" data-tag="onrust"><span class="opt-emoji">🌙</span> Onrust of moeilijk tot rust komen</button>
+          </div>
+        </div>
+
+        <div class="checker-step" data-step="2">
+          <p class="checker-q">Vraag 2 van 3</p>
+          <h3>Hoe lang speelt het al?</h3>
+          <div class="checker-options">
+            <button class="opt" data-next="3"><span class="opt-emoji">🕐</span> Net begonnen</button>
+            <button class="opt" data-next="3"><span class="opt-emoji">📅</span> Een paar weken</button>
+            <button class="opt" data-next="3"><span class="opt-emoji">🔁</span> Komt steeds terug</button>
+            <button class="opt" data-next="3"><span class="opt-emoji">⏳</span> Al maanden</button>
+          </div>
+        </div>
+
+        <div class="checker-step" data-step="3">
+          <p class="checker-q">Vraag 3 van 3</p>
+          <h3>Hoe groot is je hond?</h3>
+          <div class="checker-options">
+            <button class="opt" data-next="result"><span class="opt-emoji">🐕</span> Klein (tot 10 kg)</button>
+            <button class="opt" data-next="result"><span class="opt-emoji">🐕‍🦺</span> Middel (10–25 kg)</button>
+            <button class="opt" data-next="result"><span class="opt-emoji">🦮</span> Groot (25 kg+)</button>
+            <button class="opt" data-next="result"><span class="opt-emoji">🤷</span> Weet ik niet zeker</button>
+          </div>
+        </div>
+
+        <div class="checker-result" data-step="result">
+          <span class="result-pill">Onze aanbeveling</span>
+          <h3 id="resultTitle">NibblyTails Anti-Jeuk</h3>
+          <p id="resultBody">Op basis van je antwoorden past dit het beste. Ondersteunt huid &amp; vacht van binnenuit, met zichtbaar resultaat in 4–8 weken — of je geld terug.</p>
+          <div class="hero-actions" style="justify-content:center;">
+            <a href="#prijzen" class="btn btn--primary">Bekijk dit supplement →</a>
+            <button class="btn btn--ghost" id="checkerRestart">Opnieuw</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ANTI-JEUK · FINN PDP-BLAUWDRUK =====================
+       Principe 8: symptoom-belofte → darm-reframe → ingrediënt-bewijs → before/after
+       → tijdlijn → dierenarts → 3 prijzen → garantie. -->
+  <section class="section sku" id="anti-jeuk">
+    <div class="container">
+      <!-- symptoom-belofte -->
+      <div class="sku-hero">
+        <div class="sku-hero-media">
+          <svg class="pouch pouch--sm" viewBox="0 0 300 380" role="img" aria-label="NibblyTails Anti-Jeuk verpakking">
+            <ellipse cx="150" cy="366" rx="98" ry="12" fill="rgba(31,42,35,.14)"/>
+            <rect x="58" y="26" width="184" height="20" rx="6" fill="#1F2A23"/>
+            <rect x="46" y="42" width="208" height="316" rx="22" fill="#2C5128"/>
+            <rect x="46" y="42" width="26" height="316" rx="22" fill="#FBF7EE" opacity=".06"/>
+            <text x="150" y="92" text-anchor="middle" class="pouch-wm">NibblyTails</text>
+            <text x="150" y="116" text-anchor="middle" class="pouch-mini">PREMIUM · ADULT · SKIN · COAT</text>
+            <g transform="translate(150 196)" stroke="#889A7C" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-22 34 C-30 14 -28 -2 -18 -10 C-22 -22 -16 -30 -10 -28 C-6 -34 4 -34 8 -28 C16 -30 22 -20 18 -10 C28 -2 30 16 22 34 Z"/>
+              <circle cx="-9" cy="-12" r="2.2" fill="#889A7C" stroke="none"/>
+              <circle cx="9" cy="-12" r="2.2" fill="#889A7C" stroke="none"/>
+              <path d="M-3 -4 q3 3 6 0"/>
+              <path d="M-18 -10 q-8 -10 -2 -18"/><path d="M18 -10 q8 -10 2 -18"/>
+            </g>
+            <rect x="92" y="244" width="116" height="34" rx="17" fill="#FBF7EE"/>
+            <text x="150" y="266" text-anchor="middle" class="pouch-sku">ANTI-JEUK</text>
+            <text x="150" y="300" text-anchor="middle" class="pouch-claim">Ondersteunt een gezonde huid &amp; vacht</text>
+            <text x="150" y="334" text-anchor="middle" class="pouch-chews">60 SOFT CHEWS</text>
+          </svg>
+        </div>
+        <div class="sku-hero-copy">
+          <p class="eyebrow">Onze hero · meestgekozen</p>
+          <h2>De huidsteun waar je hond naar zit te jeuken.</h2>
+          <p class="lead">Anti-Jeuk ondersteunt huid, weerstand en spijsvertering bij honden die krabben, likken en bijten — zonder pillen, in een snoepje waar ze graag op kauwen.</p>
+          <ul class="sku-bullets">
+            <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Ondersteunt een gezonde huid &amp; vacht</li>
+            <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Ondersteunt de weerstand</li>
+            <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Ondersteunt een rustige spijsvertering</li>
+          </ul>
+          <a href="#prijzen" class="btn btn--primary btn--lg">Bekijk prijzen &amp; opties →</a>
+          <p class="sku-microtrust"><span class="stars" aria-hidden="true">★★★★★</span> 4,8 · <span class="ph">[aantal] reviews</span> · 60 dagen garantie</p>
+        </div>
+      </div>
+
+      <!-- darm-reframe -->
+      <div class="reframe">
+        <p class="eyebrow center">Waarom van binnenuit</p>
+        <h3 class="center">Jeuk los je zelden op aan de buitenkant.</h3>
+        <p class="lead center">Een groot deel van de afweer en de huidbalans van je hond begint in de darm. Daarom werkt Anti-Jeuk aan de bron: een rustige darm en een gevoede huidbarrière, niet alleen het symptoom.</p>
+      </div>
+
+      <!-- ingrediënt-bewijs -->
+      <div class="ingredients">
+        <p class="eyebrow center">Wat erin zit</p>
+        <h3 class="center">Doordachte werkstoffen, geen vulling</h3>
+        <div class="ingredient-grid">
+          <div class="ingredient">
+            <span class="ing-emoji">🐟</span>
+            <strong>Omega-3 (visolie)</strong>
+            <p>Voedt de huidbarrière en ondersteunt een zachte, glanzende vacht.</p>
+          </div>
+          <div class="ingredient">
+            <span class="ing-emoji">🦠</span>
+            <strong>Probiotica</strong>
+            <p>Ondersteunt een rustige darm — de basis van een gezonde afweer.</p>
+          </div>
+          <div class="ingredient">
+            <span class="ing-emoji">🍃</span>
+            <strong>Quercetine</strong>
+            <p>Plantenstof die de natuurlijke histamine-respons ondersteunt.</p>
+          </div>
+          <div class="ingredient">
+            <span class="ing-emoji">🍯</span>
+            <strong>Bijenpropolis</strong>
+            <p>Van nature ondersteunend voor huid en weerstand.</p>
+          </div>
+        </div>
+        <p class="ing-note center"><span class="ph">[Volledige werkstof-doseringen per snoepje — invullen vanuit het definitieve recept]</span></p>
+      </div>
+
+      <!-- before/after -->
+      <div class="beforeafter">
+        <div class="ba-card">
+          <p class="eyebrow">Huid in beeld</p>
+          <h3>Van geïrriteerd naar rustig</h3>
+          <p>Bij veel honden zie je de huid in de loop van een kuur zichtbaar kalmeren. Eerlijk beeld: resultaten verschillen per hond.</p>
+        </div>
+        <div class="ba-images">
+          <!-- PLACEHOLDER: vervang door echte before/after-huidfoto's (Finn-stijl). -->
+          <figure class="ba-img"><div class="ba-ph ba-before">Foto<br>vóór</div><figcaption>Week 1 · geïrriteerde huid</figcaption></figure>
+          <figure class="ba-img"><div class="ba-ph ba-after">Foto<br>ná</div><figcaption>Week 8 · rustige huid</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- tijdlijn (Principe 4) -->
+      <div class="timeline" id="tijdlijn">
+        <p class="eyebrow center">Eerlijk over wat je mag verwachten</p>
+        <h3 class="center">Geen wondermiddel. Wel een opbouw.</h3>
+        <div class="timeline-track">
+          <div class="tl-step reveal">
+            <div class="tl-week">Week 1–2</div>
+            <h4>Gewenning</h4>
+            <p>Je hond went aan de smaak en de werkstoffen bouwen op. Nog weinig zichtbaar — dat hoort zo.</p>
+            <span class="tl-handle">@bella_thelab</span>
+          </div>
+          <div class="tl-step reveal">
+            <div class="tl-week">Week 3–4</div>
+            <h4>Eerste rust</h4>
+            <p>Minder krabben en likken, een rustigere huid. Hier merken de meeste baasjes het kantelpunt.</p>
+            <span class="tl-handle">@nala.devriendje</span>
+          </div>
+          <div class="tl-step reveal">
+            <div class="tl-week">Week 6–8</div>
+            <h4>Volle effect</h4>
+            <p>Zachtere vacht, kalmere huid, een hond die zich weer zijn oude zelf voelt.</p>
+            <span class="tl-handle">@boris.bouvier</span>
+          </div>
+        </div>
+        <p class="tl-note center">Geef het minstens 8 weken — daar is onze garantie ook op gebouwd. <span class="ph">(@handles = placeholder voor echte klant-content)</span></p>
+      </div>
+
+      <!-- dierenarts (Principe 2) -->
+      <div class="vet" id="dierenarts">
+        <div class="vet-photo" aria-hidden="true">
+          <!-- PLACEHOLDER: echte foto van de NL/BE-dierenarts -->
+          <svg class="ico-vet" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-5 0-9 2.5-9 6v2h18v-2c0-3.5-4-6-9-6Z"/></svg>
+        </div>
+        <div class="vet-copy">
+          <p class="eyebrow">De dierenarts achter de formule</p>
+          <blockquote>"Jeuk los je zelden op aan de buitenkant. Daarom begint elke NibblyTails-formule bij de darm en de huidbarrière — daar waar het werkelijk zit."</blockquote>
+          <div class="vet-sign">
+            <strong class="ph">Dr. [Naam dierenarts]</strong>
+            <span>Dierenarts · meewerkend aan elke NibblyTails-formule</span>
+            <!-- PLACEHOLDER: echte NL/BE-dierenarts bij naam (open punt, deadline 15 juni). -->
+          </div>
+          <div class="vet-badges">
+            <span>Geen vulstoffen</span>
+            <span>Dosering op gewicht</span>
+            <span>Gemaakt in de EU</span>
+            <span>Getest op verdraagbaarheid</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 prijzen (Principe 6) -->
+      <div class="pricing" id="prijzen">
+        <div class="center sec-head">
+          <p class="eyebrow">Heldere prijzen, geen verrassingen</p>
+          <h3>Kies wat bij je past</h3>
+          <p class="lead">Elke optie met dezelfde 60-dagen garantie. Het abonnement is zacht: pauzeer of stop wanneer je wilt, geen lock-in.</p>
+        </div>
+        <div class="price-grid">
+          <div class="price-card">
+            <div class="price-name">Eenmalig</div>
+            <p class="price-desc">Gewoon één keer proberen.</p>
+            <div class="price-tag"><span class="amount">€34</span><span class="per">/ pot · 60 snoepjes</span></div>
+            <div class="price-unit">€0,57 per snoepje</div>
+            <span class="price-save price-save--empty">.</span>
+            <ul class="price-features">
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> 1 maand voorraad</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> 60 dagen garantie</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Geen verplichtingen</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block">Eenmalig bestellen</a>
+          </div>
+
+          <div class="price-card price-card--featured">
+            <div class="price-flag">Meestgekozen · beste prijs</div>
+            <div class="price-name">Abonnement</div>
+            <p class="price-desc">Op tijd geleverd, nooit zonder.</p>
+            <div class="price-tag"><span class="amount">€28,90</span><span class="per">/ maand</span></div>
+            <div class="price-unit">€0,48 per snoepje</div>
+            <span class="price-save">Bespaar 15% + gratis verzending</span>
+            <ul class="price-features">
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Elke maand automatisch geleverd</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Pauzeer of stop wanneer je wilt</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Gratis verzending · 60 dagen garantie</li>
+            </ul>
+            <a href="#" class="btn btn--primary btn--block">Start abonnement</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-name">2-pak voordeel</div>
+            <p class="price-desc">De volle kuur in één keer.</p>
+            <div class="price-tag"><span class="amount">€59</span><span class="per">/ 2 potten</span></div>
+            <div class="price-unit">€0,49 per snoepje</div>
+            <span class="price-save">Bespaar €9 + gratis verzending</span>
+            <ul class="price-features">
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> 2 maanden voorraad</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Genoeg voor de kantel-periode</li>
+              <li><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> 60 dagen garantie</li>
+            </ul>
+            <a href="#" class="btn btn--ghost btn--block">2-pak kopen</a>
+          </div>
+        </div>
+        <p class="price-foot">Prijzen incl. btw. Gratis verzending vanaf €40 en altijd bij het abonnement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== REAL DOGS · testimonials =====================
+       Principe 3: échte namen + ras + leeftijd (Finn). Duidelijk placeholder. -->
+  <section class="section reals" id="reviews">
+    <div class="container">
+      <div class="review-head">
+        <div>
+          <p class="eyebrow">Echte honden, echte baasjes</p>
+          <h2>Waar baasjes over kwispelen</h2>
+        </div>
+        <div class="review-score">
+          <div class="rs-num">4,8 <span class="stars" aria-hidden="true">★★★★★</span></div>
+          <small><span class="ph">[aantal] geverifieerde reviews</span> · onafhankelijk verzameld</small>
+          <!-- PLACEHOLDER: koppel later een echte review-widget (Trustpilot/Judge.me). -->
+        </div>
+      </div>
+
+      <div class="reals-grid">
+        <article class="real-card reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>"Na drie weken was het nachtelijke gekrab voorbij. Loulou slaapt weer door en ik ook."</p>
+          <div class="real-author">
+            <span class="real-avatar">L</span>
+            <div>
+              <strong class="ph">[Naam] · Loulou</strong>
+              <span>Cockerspaniël · 4 jr · Utrecht</span>
+              <span class="real-verified"><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Geverifieerde aankoop</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="real-card reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>"De vacht is zichtbaar zachter en de schilfertjes zijn weg. Eindelijk iets dat werkt zonder pillen."</p>
+          <div class="real-author">
+            <span class="real-avatar">B</span>
+            <div>
+              <strong class="ph">[Naam] · Boris</strong>
+              <span>Labrador · 6 jr · Antwerpen</span>
+              <span class="real-verified"><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Geverifieerde aankoop</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="real-card reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>"Skeptisch besteld, we hadden al van alles geprobeerd. Dit is het eerste dat het verschil maakte."</p>
+          <div class="real-author">
+            <span class="real-avatar">M</span>
+            <div>
+              <strong class="ph">[Naam] · Mango</strong>
+              <span>Franse Bulldog · 3 jr · Rotterdam</span>
+              <span class="real-verified"><svg class="ico" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Geverifieerde aankoop</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="reals-note center"><span class="ph">Namen + foto's = placeholder. Vervang door écht verzamelde, geverifieerde reviews vóór launch.</span></p>
+    </div>
+  </section>
+
+  <!-- ===================== GARANTIE =====================
+       Principe 5: prominente risk-reversal. -->
+  <section class="section--tight guarantee">
+    <div class="container guarantee-inner">
+      <div class="guarantee-seal" aria-hidden="true">
+        <span>Onze belofte</span><b>60</b><span>dagen</span>
+      </div>
+      <div>
+        <h2>Kieskeurige hond? Geen probleem.</h2>
+        <p>Probeer NibblyTails 60 dagen. Zie je geen verschil — of lust je hond ze niet — dan krijg je je geld terug, ook bij een lege pot. Het risico ligt bij ons.</p>
+      </div>
+      <a href="#prijzen" class="btn btn--cream">Probeer zonder risico</a>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section faq">
+    <div class="container">
+      <div class="center sec-head">
+        <p class="eyebrow">Veelgestelde vragen</p>
+        <h2>Nog twijfels? Logisch.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">Hoe snel zie ik resultaat? <span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>De meeste baasjes merken rond week 3–4 de eerste rust, met het volle effect na 6–8 weken. Supplementen werken van binnenuit, dus geef het minstens een volle kuur. Daar is onze 60-dagen garantie ook op gebouwd.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is het veilig voor mijn hond? <span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Elke formule is samengesteld met een dierenarts, gemaakt in de EU en getest op verdraagbaarheid. Doseer op gewicht volgens de verpakking. Twijfel je door medicatie of een aandoening? Overleg dan altijd eerst met je eigen dierenarts.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Mijn hond is kieskeurig. Eet hij dit wel? <span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>De soft chews zijn op smaak gemaakt waar honden vrijwillig voor komen. Lukt het toch niet, dan val je gewoon onder de 60-dagen garantie en krijg je je geld terug.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Hoe werkt het abonnement? <span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Je ontvangt elke maand automatisch een nieuwe pot tegen de laagste prijs, met gratis verzending. Pauzeren, overslaan of stoppen kan op elk moment in één klik. Geen lock-in, geen kleine lettertjes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Wat als het niet werkt? <span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Dan krijg je je geld terug, tot 60 dagen na aankoop, ook bij een lege pot. Eén mailtje is genoeg. Het risico ligt bij ons.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section class="section final-cta">
+    <div class="container center">
+      <p class="eyebrow">Klaar om te beginnen?</p>
+      <h2>Kwispelen begint van binnen.</h2>
+      <p class="lead center">Doe de check van 30 seconden en zie welk supplement past. Zonder risico, met 60 dagen garantie.</p>
+      <a href="#checker" class="btn btn--primary btn--lg">Doe de check →</a>
+    </div>
+  </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="wordmark wordmark--footer">Nibbly<span class="wm-tails">Ta<span class="wm-i">i<span class="wm-paw" aria-hidden="true"></span></span>ls</span></span>
+          <p class="footer-tag">Kwispelen begint van binnen.</p>
+          <p>Doordachte, dagelijkse ondersteuning voor het welzijn van je hond. Ontwikkeld met een dierenarts.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Producten</h4>
+          <a href="#anti-jeuk">Anti-Jeuk</a>
+          <a href="#">Huid &amp; Vacht</a>
+          <a href="#">Darm &amp; Spijsvertering</a>
+          <a href="#">Rust &amp; Balans</a>
+        </div>
+        <div class="footer-col">
+          <h4>NibblyTails</h4>
+          <a href="#dierenarts">Onze dierenarts</a>
+          <a href="#tijdlijn">Wat te verwachten</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#checker">Doe de check</a>
+        </div>
+        <div class="footer-col">
+          <h4>Service</h4>
+          <a href="#">60 dagen garantie</a>
+          <a href="#">Verzending &amp; retour</a>
+          <a href="#">Contact</a>
+          <a href="#faq">Veelgestelde vragen</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NibblyTails. Met zorg gemaakt in de EU.</span>
+        <span>Algemene voorwaarden · Privacy · Cookies</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
